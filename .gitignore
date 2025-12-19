@@ -1,0 +1,93 @@
+# =============== Python ===============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+wheels/
+*.whl
+pip-wheel-metadata/
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+nosetests.xml
+tox/
+.coverage
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# =============== PyTorch / ML ===============
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.onnx
+*.trt
+*.engine
+*.bin
+*.safetensors
+runs/
+lightning_logs/
+mlruns/
+*.log
+logs/
+tensorboard/
+experiments/
+checkpoints/
+*.ckpt
+wandb/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+# =============== Jupyter ===============
+*.ipynb_checkpoints
+*.ipynb
+!notebooks/*.ipynb          # 如果只想忽略根目录的，保留子目录可改规则
+
+# =============== IDE ===============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# =============== OS ===============
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# =============== 环境 ===============
+.env
+.venv
+venv/
+env/
+ENV/
+.env.bak/
+.conda-env/
+
+# =============== 私有配置 ===============
+config.yaml
+config.yml
+config.json
+*.key
+*.pem
+*.crt
+secrets/
+credentials/
